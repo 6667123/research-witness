@@ -1,0 +1,33 @@
+{
+  "study_id": "DEMO-2026-001",
+  "title": "虚拟演示研究",
+  "registered_at_utc": "2026-12-20T15:35:16.924295+00:00",
+  "submitted_at_utc": null,
+  "github_commit_sha": null,
+  "github_repo": "(待Hank指定)",
+  "files": {
+    "preregistration": {
+      "sha256": "7d76000a6279ef3b35d6bf3dacfbb89b96dec37ccbbfa4ed2c64638938805562",
+      "public": true
+    },
+    "prediction": {
+      "sha256": "2962630a503d1cd64a4b8c9033869575ab6a0c7d4d78d568687cccd01b1b7f51",
+      "public": false
+    },
+    "model_code": {
+      "sha256": "863b72fe64c5f892fda1abf82597f55716c83ef8451050503282682e16cb1143",
+      "public": false
+    },
+    "data": {
+      "sha256": "eaa4055c51b1555978bbe8a7d0658bc959c70fb0ae89b7bb831af4535a65481d",
+      "public": false
+    }
+  },
+  "prediction_time": null,
+  "reveal_time": null,
+  "eval_script_version": "witness.py v1.1",
+  "owner": "Muse",
+  "external_witness": "github_commit",
+  "privacy_check": "pending",
+  "note": "虚拟演示，未推送"
+}
