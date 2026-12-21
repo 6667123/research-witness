@@ -1,0 +1,9 @@
+# preregistration_2026_pv_trio lock record
+# locked_at: 2026-12-21T12:45:08+08:00 (Asia/Shanghai, local clock, no external trusted timestamp)
+# information_cutoff: 2026-12-21
+# scope: SHA-256 over raw bytes (UTF-8, LF, no post-normalization) of the 3 files listed below
+# verify: grep -v '^#' preregistration_2026_pv_trio.sha256 | sha256sum -c -
+# limitation: local hash proves consistency with this record only, not lock time; external witness via research-witness requires Hank confirmation; not pushed to GitHub in this round
+a1ebc38bb911f2ca63afdc5993c2a22ff7d090fcf8ab6a8bb5c8150d178fd354  PROTOCOL.md
+a4bd24bb0b644e0e9f3ac702d504e70ef8fb72c6dd2ae79b19f5ebcc556dab0f  preregistration_2026_pv_trio.md
+452dff977e27cc629c83fbd51bc86612d8b019a0a256105a3516e7f5e7fef0de  preregistration_2026_pv_trio.json

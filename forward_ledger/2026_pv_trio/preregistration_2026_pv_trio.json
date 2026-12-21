@@ -1,0 +1,480 @@
+{
+  "case": "preregistration_2026_pv_trio",
+  "title": "光伏三巨头 2026 年报前瞻预测预注册",
+  "information_cutoff": "2026-12-21",
+  "unit": "CNY 100m (yi) unless noted; gross margin in percent",
+  "disclaimer": "学习用途，非投资建议；不给买卖建议/目标价；不声称本科/博士水平",
+  "protocol": "PROTOCOL.md (same directory); scoring: hit rate (expected 12/15), AE/RE, Winkler alpha=0.2 normalized, over-wide caps and 1.5x penalty, 3-class attribution",
+  "sources": [
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "title": "2026年三季度报告",
+      "announcement_no": "2026-063",
+      "disclosed": "2026-10-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645511.PDF",
+      "pages": "主要数据 p.2; 合并利润表 p.15-16; 合并现金流量表 p.17-18; 共18页"
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "title": "2026年第三季度报告",
+      "announcement_no": "临2026-066号",
+      "disclosed": "2026-10-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647875.PDF",
+      "pages": "主要数据 p.1-2; 合并利润表 p.9-10; 合并现金流量表 p.11-13; 共20页"
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "title": "通威股份有限公司2026年第三季度报告",
+      "disclosed": "2026-10-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648921.PDF",
+      "pages": "主要数据 p.1; 合并利润表 p.9-10; 合并现金流量表 p.11-12; 共13页"
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "title": "关于2026年前三季度计提资产减值准备的公告",
+      "disclosed": "2026-10-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647904.PDF",
+      "note": "前三季度计提11.21亿: 存货跌价3.01亿, 长期资产7.80亿, 合同资产0.40亿"
+    },
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "title": "关于发行股份购买资产并募集配套资金暨关联交易事项的进展公告",
+      "disclosed": "2026-12-12",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722792.PDF",
+      "note": "购买中环领先65.80%股份; 审计评估未完成, 尚需多项审批"
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "title": "关于发行股份及支付现金购买资产并募集配套资金的进展公告",
+      "disclosed": "2026-12-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704288.PDF",
+      "note": "购买丽豪清能100%股权; 各方仍在协商方案"
+    },
+    {
+      "note": "2026年业绩预告分类全量检索(巨潮, 2026-01-01~2026-12-21): 三家均无2026全年业绩预告, 仅2026-07半年度预告与2026-01的2025年度预告"
+    },
+    {
+      "note": "历史Q4季节性: 三家2023/2024/2025三季报(巨潮)前三季度累计数 + 2023-2025全年数(../examples/pv_trio_2025_comparison_data.json); 2024资产减值取2025年报比较列"
+    },
+    {
+      "company": "TCL中环",
+      "title": "2023/2024/2025年三季度报告",
+      "urls": [
+        "https://static.cninfo.com.cn/finalpage/2023-10-26/1218151244.PDF",
+        "https://static.cninfo.com.cn/finalpage/2024-10-29/1221544325.PDF",
+        "https://static.cninfo.com.cn/finalpage/2025-10-29/1224756929.PDF"
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "title": "2023/2024/2025年第三季度报告",
+      "urls": [
+        "https://static.cninfo.com.cn/finalpage/2023-10-31/1218206435.PDF",
+        "https://static.cninfo.com.cn/finalpage/2024-10-31/1221575084.PDF",
+        "https://static.cninfo.com.cn/finalpage/2025-10-31/1224771207.PDF"
+      ]
+    },
+    {
+      "company": "通威股份",
+      "title": "2023/2024/2025年第三季度报告",
+      "urls": [
+        "https://static.cninfo.com.cn/finalpage/2023-10-26/1218147996.PDF",
+        "https://static.cninfo.com.cn/finalpage/2024-10-31/1221576072.PDF",
+        "https://static.cninfo.com.cn/finalpage/2025-10-25/1224735425.PDF"
+      ]
+    }
+  ],
+  "anchors_2026_q1_q3_actual_unaudited": {
+    "TCL中环002129": {
+      "revenue": 235.14,
+      "cost": 252.38,
+      "gross_margin_pct": -7.33,
+      "deducted_parent_net": -51.5,
+      "ocf": 4.31,
+      "capex": 39.81,
+      "asset_impairment_loss": -12.42,
+      "q3_single_revenue": 92.0,
+      "q3_single_deducted": -12.52
+    },
+    "隆基绿能601012": {
+      "revenue": 438.64,
+      "cost": 425.25,
+      "gross_margin_pct": 3.05,
+      "deducted_parent_net": -55.33,
+      "ocf": -34.67,
+      "capex": 24.32,
+      "asset_impairment_loss": -11.21,
+      "q3_single_revenue": 168.19,
+      "q3_single_deducted": -15.02
+    },
+    "通威股份600438": {
+      "revenue": 583.37,
+      "cost": 585.96,
+      "gross_margin_pct": -0.44,
+      "deducted_parent_net": -68.68,
+      "ocf": 20.24,
+      "capex": 47.4,
+      "asset_impairment_loss": -27.22,
+      "q3_single_revenue": 239.8,
+      "q3_single_deducted": -15.85
+    }
+  },
+  "historical_q4_derived": {
+    "note": "Q4 = 全年 - 前三季度累计; 前三季度优先取次年三季报比较列(重述后), 扣非比较列缺失时取当年原报数; 全年毛利率为已核对数据(2位小数), Q4毛利率为近似",
+    "TCL中环002129": {
+      "2023": {
+        "q4_revenue": 104.9,
+        "q4_share_fy_pct": 17.7,
+        "q4_gm_pct": 6.9,
+        "q4_deducted": -27.3,
+        "q4_ocf": 16.0,
+        "q4_capex": 25.0
+      },
+      "2024": {
+        "q4_revenue": 58.4,
+        "q4_share_fy_pct": 20.5,
+        "q4_gm_pct": -12.4,
+        "q4_deducted": -39.8,
+        "q4_ocf": 2.8,
+        "q4_capex": 15.6,
+        "q4_asset_impairment": 25.3
+      },
+      "2025": {
+        "q4_revenue": 74.8,
+        "q4_share_fy_pct": 25.7,
+        "q4_gm_pct": -6.7,
+        "q4_deducted": -37.3,
+        "q4_ocf": 5.2,
+        "q4_capex": 9.0,
+        "q4_asset_impairment": 19.9
+      }
+    },
+    "隆基绿能601012": {
+      "2023": {
+        "q4_revenue": 354.0,
+        "q4_share_fy_pct": 27.3,
+        "q4_gm_pct": 12.9,
+        "q4_deducted": -6.5,
+        "q4_ocf": -12.7,
+        "q4_capex": 15.4
+      },
+      "2024": {
+        "q4_revenue": 239.9,
+        "q4_share_fy_pct": 29.0,
+        "q4_gm_pct": 6.1,
+        "q4_deducted": -22.5,
+        "q4_ocf": 36.4,
+        "q4_capex": 31.8,
+        "q4_asset_impairment": 21.4
+      },
+      "2025": {
+        "q4_revenue": 194.3,
+        "q4_share_fy_pct": 27.6,
+        "q4_gm_pct": -0.3,
+        "q4_deducted": -29.1,
+        "q4_ocf": 25.4,
+        "q4_capex": 7.2,
+        "q4_asset_impairment": 9.3
+      }
+    },
+    "通威股份600438": {
+      "2023": {
+        "q4_revenue": 276.8,
+        "q4_share_fy_pct": 19.9,
+        "q4_gm_pct": 14.8,
+        "q4_deducted": -20.3,
+        "q4_ocf": 96.5,
+        "q4_capex": 199.2
+      },
+      "2024": {
+        "q4_revenue": 237.2,
+        "q4_share_fy_pct": 25.8,
+        "q4_gm_pct": 3.1,
+        "q4_deducted": -30.2,
+        "q4_ocf": -18.4,
+        "q4_capex": 77.9,
+        "q4_asset_impairment": 20.0
+      },
+      "2025": {
+        "q4_revenue": 195.3,
+        "q4_share_fy_pct": 23.2,
+        "q4_gm_pct": 2.6,
+        "q4_deducted": -44.0,
+        "q4_ocf": -14.5,
+        "q4_capex": 51.3,
+        "q4_asset_impairment": 28.4
+      }
+    }
+  },
+  "predictions_2026_full_year": [
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "metric": "revenue",
+      "unit": "yi",
+      "p50": 323.1,
+      "p10": 309.1,
+      "p90": 337.1,
+      "implied_q4_p50": 88.0,
+      "implied_q4_range": [
+        74,
+        102
+      ]
+    },
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "metric": "gross_margin_pct",
+      "unit": "pct",
+      "p50": -7.1,
+      "p10": -8.5,
+      "p90": -5.8,
+      "implied_q4_gm_p50_pct": -6.5,
+      "implied_q4_gm_range_pct": [
+        -11,
+        -2
+      ]
+    },
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "metric": "deducted_parent_net",
+      "unit": "yi",
+      "p50": -76.5,
+      "p10": -89.5,
+      "p90": -65.5,
+      "implied_q4_p50": -25.0,
+      "implied_q4_range": [
+        -38,
+        -14
+      ]
+    },
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "metric": "ocf",
+      "unit": "yi",
+      "p50": 12.3,
+      "p10": -1.7,
+      "p90": 26.3,
+      "implied_q4_p50": 8.0,
+      "implied_q4_range": [
+        -6,
+        22
+      ]
+    },
+    {
+      "company": "TCL中环",
+      "code": "002129",
+      "metric": "capex",
+      "unit": "yi",
+      "p50": 51.8,
+      "p10": 46.8,
+      "p90": 58.8,
+      "implied_q4_p50": 12.0,
+      "implied_q4_range": [
+        7,
+        19
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "metric": "revenue",
+      "unit": "yi",
+      "p50": 610.6,
+      "p10": 586.6,
+      "p90": 634.6,
+      "implied_q4_p50": 172.0,
+      "implied_q4_range": [
+        148,
+        196
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "metric": "gross_margin_pct",
+      "unit": "pct",
+      "p50": 3.6,
+      "p10": 2.3,
+      "p90": 4.9,
+      "implied_q4_gm_p50_pct": 5.0,
+      "implied_q4_gm_range_pct": [
+        1,
+        9
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "metric": "deducted_parent_net",
+      "unit": "yi",
+      "p50": -75.3,
+      "p10": -89.3,
+      "p90": -63.3,
+      "implied_q4_p50": -20.0,
+      "implied_q4_range": [
+        -34,
+        -8
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "metric": "ocf",
+      "unit": "yi",
+      "p50": -4.7,
+      "p10": -29.7,
+      "p90": 20.3,
+      "implied_q4_p50": 30.0,
+      "implied_q4_range": [
+        5,
+        55
+      ]
+    },
+    {
+      "company": "隆基绿能",
+      "code": "601012",
+      "metric": "capex",
+      "unit": "yi",
+      "p50": 34.3,
+      "p10": 29.3,
+      "p90": 44.3,
+      "implied_q4_p50": 10.0,
+      "implied_q4_range": [
+        5,
+        20
+      ]
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "metric": "revenue",
+      "unit": "yi",
+      "p50": 781.4,
+      "p10": 751.4,
+      "p90": 811.4,
+      "implied_q4_p50": 198.0,
+      "implied_q4_range": [
+        168,
+        228
+      ]
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "metric": "gross_margin_pct",
+      "unit": "pct",
+      "p50": 0.1,
+      "p10": -1.0,
+      "p90": 1.1,
+      "implied_q4_gm_p50_pct": 1.5,
+      "implied_q4_gm_range_pct": [
+        -2,
+        5
+      ],
+      "note": "全年毛利额折算0.05%, 四舍五入0.1%"
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "metric": "deducted_parent_net",
+      "unit": "yi",
+      "p50": -100.7,
+      "p10": -118.7,
+      "p90": -84.7,
+      "implied_q4_p50": -32.0,
+      "implied_q4_range": [
+        -50,
+        -16
+      ]
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "metric": "ocf",
+      "unit": "yi",
+      "p50": 12.2,
+      "p10": -9.8,
+      "p90": 38.2,
+      "implied_q4_p50": -8.0,
+      "implied_q4_range": [
+        -30,
+        18
+      ]
+    },
+    {
+      "company": "通威股份",
+      "code": "600438",
+      "metric": "capex",
+      "unit": "yi",
+      "p50": 75.4,
+      "p10": 62.4,
+      "p90": 95.4,
+      "implied_q4_p50": 28.0,
+      "implied_q4_range": [
+        15,
+        48
+      ]
+    }
+  ],
+  "q4_assumptions": {
+    "TCL中环002129": {
+      "drivers": [
+        "中环领先65.80%股权交易2026-12-31前不交割, 归母/少数股东分配口径不变",
+        "光伏价格Q4围绕现金成本窄幅波动, 不大幅反弹或再探底",
+        "半导体材料Q4维持Q3单季盈利运行率",
+        "Q4资产减值P50 14亿, 区间[6,26]亿(2024/2025年Q4为25.3/19.9亿, 商誉36.44亿为尾部风险)"
+      ],
+      "falsification": [
+        "F1: 披露中环领先交易2026-12-31(含)前完成交割/过户, 或2026年报合并范围新增一道新能源以外重大主体 => 驱动假设1证伪",
+        "F2: Q4资产减值(年报资产减值损失-12.42亿)落在[6,26]亿之外 => 减值假设证伪"
+      ]
+    },
+    "隆基绿能601012": {
+      "drivers": [
+        "BC组件出货占比与毛利率改善Q4延续",
+        "存货200.85亿/合同负债87.05亿在Q4转化为收入与回款而非跌价",
+        "汇兑与联营企业损益Q4无大额单向冲击(中枢零增量, 区间放宽)",
+        "Q4资产减值P50 8亿, 区间[2,20]亿(前三季度已计提11.21亿)"
+      ],
+      "falsification": [
+        "F1: Q4收入(年报数-438.64亿)<148亿 => 备货转化假设证伪",
+        "F2: Q4资产减值(年报数-11.21亿)落在[2,20]亿之外 => 减值假设证伪"
+      ]
+    },
+    "通威股份600438": {
+      "drivers": [
+        "丽豪清能交易2026-12-31前不交割不并表",
+        "农牧业务Q4维持正毛利垫底, 光伏价格不大幅反弹",
+        "员工持股计划股份支付对2026扣非影响<2亿(金额未知, 为假设)",
+        "Q4资产减值P50 18亿, 区间[8,34]亿(2024/2025年Q4为20.0/28.4亿)"
+      ],
+      "falsification": [
+        "F1: 披露丽豪清能交易2026-12-31(含)前完成交割/纳入合并范围 => 驱动假设1证伪",
+        "F2: Q4资产减值(年报数-27.22亿)落在[8,34]亿之外 => 减值假设证伪"
+      ]
+    }
+  },
+  "method_notes": [
+    "全年P50=2026前三季度锚定数+Q4预测增量; 毛利率由全年毛利额/全年收入折算",
+    "三季报扣非累计与单季均有披露, 直接锚定; 单季成本/毛利率/OCF/capex不披露, Q4推导锚累计口径+历史Q4, 为推导限制",
+    "OCF为CAS报表口径(大体付息前), 不加回利息, 见../FRAMEWORK.md第1.1节",
+    "capex=购建固定资产、无形资产和其他长期资产支付的现金, 不含取得子公司付现",
+    "区间宽度均在PROTOCOL.md第3.4节过宽阈值内; 宽度依据历史Q4波动与减值不确定性, 见正文第4节"
+  ],
+  "unknowns": [
+    "Q4产品价格/开工率/订单实际路径, 三家无Q4指引",
+    "年末减值测试参数与审计调整",
+    "汇兑/联营/诉讼等非经营项Q4发生额",
+    "两笔在途并购交割时点与会计处理",
+    "三季报未经审计, 年报审计可能调整锚定数"
+  ]
+}
